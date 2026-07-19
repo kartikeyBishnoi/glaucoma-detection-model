@@ -1,0 +1,106 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Build
+build/
+dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Models
+*.h5
+*.keras
+*.ckpt
+*.pth
+*.pt
+
+# Large datasets
+dataset/
+datasets/
+data/
+
+# Kaggle downloads
+*.csv
+
+# TensorBoard
+runs/
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+*.pyc
+__pycache__/
+
+# Conda
+*.conda
+
+# Environment
+.env
+
+# Temporary
+tmp/
+temp/
+
+# Large data
+*.npy
+*.npz
+*.pkl
+
+# Model checkpoints
+checkpoints/
+weights/
+
+# Multimodal images
+Multimodal Model/Augmented_Multimodal/
+Multimodal Model/images/
+
+# OCT dataset
+Oct Model/Augmented/
+Oct Model/Control/
+Oct Model/Glaucoma/
+
+# Generated files
+*.xlsx
+*.zip
+
+# Environment
+.venv/
+Miniconda3-*.sh
+
+# Research logs
+ps2 docs/
+trash/
+experiment log/
+
+# Working directories
+**/local version/
+**/experiment log/
+**/trash/
+**/reproduced program/
+
+.directory
+
+# Research papers
+*.pdf
